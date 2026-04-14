@@ -1,9 +1,8 @@
-import Card from "./components/Card"
+import PasswordGenerator from "./components/PasswordGenerator"
 function App() {
   return (
     <>
-      <Card username="ashwani" email="test1@gmail.com" />
-      <Card username="ashish" email="test2@gmail.com" />
+      <PasswordGenerator />
     </>
   )
 }
